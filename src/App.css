@@ -1,38 +1,130 @@
-.App {
-  text-align: center;
+/* общий фон */
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* контейнер */
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* заголовок */
+h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* поиск */
+.news-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.news-search input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #1e293b;
+  color: #fff;
+  box-shadow: inset 0 0 0 1px #334155;
+}
+
+.news-search input:focus {
+  box-shadow: 0 0 0 2px #38bdf8;
+}
+
+/* кнопка */
+.news-search button {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.news-search button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+}
+
+/* список */
+.news-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  gap: 16px;
+}
+
+/* карточка */
+.news-item {
+  background: rgba(30, 41, 59, 0.8);
+  padding: 16px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: all 0.25s ease;
+}
+
+.news-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* заголовок */
+.news-item h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+/* ссылка */
+.news-item a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.news-item a:hover {
+  text-decoration: underline;
+}
+
+/* пагинация */
+.pagination {
+  margin-top: 30px;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #1e293b;
   color: white;
+  cursor: pointer;
+  transition: 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.pagination button:hover {
+  background: #334155;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.pagination span {
+  font-size: 16px;
+  opacity: 0.8;
 }
